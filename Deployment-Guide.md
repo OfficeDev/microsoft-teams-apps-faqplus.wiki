@@ -68,15 +68,17 @@ We recommend that you copy these values into a text file, using an application l
 3. Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
 
 4. Select a subscription and resource group.
-* We recommend creating a new resource group.
-* The resource group location MUST be in a data center that supports: Application Insights; Azure Search; and QnA Maker. For an up-to-date list, click [here](https://azure.microsoft.com/en-us/global-infrastructure/services/?products=logic-apps,cognitive-services,search,monitor), and select a region where the following services are available:
-* Application Insights
-* QnA Maker
-* Azure Search
+     * We recommend creating a new resource group.
+     * The resource group location MUST be in a data center that supports: Application Insights; Azure Search; and QnA Maker. 
+ For an up-to-date list, click [here](https://azure.microsoft.com/en-us/global-infrastructure/services/?products=logic- 
+ apps,cognitive-services,search,monitor), and select a region where the following services are available:
+    * Application Insights
+    * QnA Maker
+    * Azure Search
 
 5. Enter a "Base Resource Name", which the template uses to generate names for the other resources.
-* The app service names `[Base Resource Name]`, `[Base Resource Name]-config`, and `[Base Resource Name]-qnamaker` must be available. For example, if you select `contosofaqplus` as the base name, the names `contosofaqplus`, `contosofaqplus-config`, and `contosofaqplus-qnamaker` must be available (not taken); otherwise, the deployment will fail with a Conflict error.
-* Remember the base resource name that you selected. We will need it later.
+   * The app service names `[Base Resource Name]`, `[Base Resource Name]-config`, and `[Base Resource Name]-qnamaker` must be available. For example, if you select `contosofaqplus` as the base name, the names `contosofaqplus`, `contosofaqplus-config`, and `contosofaqplus-qnamaker` must be available (not taken); otherwise, the deployment will fail with a Conflict error.
+   * Remember the base resource name that you selected. We will need it later.
 
 6. Fill in the various IDs in the template:
 
@@ -88,11 +90,11 @@ We recommend that you copy these values into a text file, using an application l
 
 	4. **Tenant Id**: The tenant ID above
 
-Make sure that the values are copied as-is, with no extra spaces. The template checks that GUIDs are exactly 36 characters.
+       Make sure that the values are copied as-is, with no extra spaces. The template checks that GUIDs are exactly 36 characters.
 
 7. Fill in the "Config Admin UPN List", which is a semicolon-delimited list of users who will be allowed to access the configuration app.
-* For example, to allow Megan Bowen (meganb@contoso.com) and Adele Vance (adelev@contoso.com) to access the configuration app, set this parameter to `meganb@contoso.com;adelv@contoso.com`.
-* You can change this list later by going to the configuration app service's "Configuration" blade.
+       * For example, to allow Megan Bowen (meganb@contoso.com) and Adele Vance (adelev@contoso.com) to access the configuration app, set this parameter to `meganb@contoso.com;adelv@contoso.com`.
+       * You can change this list later by going to the configuration app service's "Configuration" blade.
 
 8. If you wish to change the app name, description, and icon from the defaults, modify the corresponding template parameters.
 
@@ -103,9 +105,9 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 11. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take more than 10 minutes for the deployment to finish.
 
 12. Once the deployment has finished, you would be directed to a page that has the following fields:
-* botId - This is the Microsoft Application ID for the FAQ Plus [Version 2] bot.
-* appDomain - This is the base domain for the FAQ Plus [Version 2] Bot.
-* configurationAppUrl - This is the URL for the configuration web application.
+       * botId - This is the Microsoft Application ID for the FAQ Plus [Version 2] bot.
+       * appDomain - This is the base domain for the FAQ Plus [Version 2] Bot.
+       * configurationAppUrl - This is the URL for the configuration web application.
 
 # Step 3: Set up authentication for the configuration app
 
@@ -116,8 +118,8 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 3. Click on the configuration app in the application list. Under "Manage", click on "Authentication" to bring up authentication settings.
 
 4. Add a new entry to "Redirect URLs":
-* **Type**: Web
-* **Redirect URL**: Location (URL) of your configuration app. This is the URL from Step 3.1.
+     * **Type**: Web
+     * **Redirect URL**: Location (URL) of your configuration app. This is the URL from Step 3.1.
 
 5. Under "Implicit grant", check "ID tokens".
 
@@ -137,11 +139,11 @@ Use the following values when connecting to the QnA service:
 
 ![Screenshot of settings](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/media/qnamaker-tutorial-create-publish-query-in-portal/create-kb-step-2.png)
 
-**Note:** Kindly add atleast one QnA pair, before publishing the knowledge base otherwise it will throw error.
+**Note:** Kindly add at least one QnA pair, before publishing the knowledge base otherwise it will throw error.
 
 After [publishing the knowledge base](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/tutorials/create-publish-query-in-portal#publish-to-get-knowledge-base-endpoints), note the knowledge base ID (see screenshot).
 
-![Screenshot of the publishing page](/Wiki/Images/kb_publishing.png)
+[[/Images/kb_publishing.png| KB publish]]
 
 Remember the knowledge base ID: we will need it in the next step.
 
@@ -159,7 +161,7 @@ Remember the knowledge base ID: we will need it in the next step.
 
 Click on "Copy" to copy the link to the clipboard.
 
-[/Images/link-to-team.png | Link to Team]]
+[[/Images/link-to-team.png | Link to Team]]
 
 4. Paste the copied link into the "Team Id" field, then press "OK".
 
@@ -167,7 +169,7 @@ Click on "Copy" to copy the link to the clipboard.
 
 5. Enter the QnA Maker knowledge base ID into the "Knowledge base ID" field, then press "OK".
 
-6. Customize the "Welcome message" that's sent to your End users when they install the app. This message supports basic markdown, such as bold, italics, bullet lists, numbered lists, and hyperlinks. See [here](https://docs.microsoft.com/en-us/adaptive-cards/authoring-cards/text-features#markdown) for complete details on what Markdown features are supported.
+6. Customize the "Welcome message" that's sent to end users when they install the app. This message supports basic markdown, such as bold, italics, bullet lists, numbered lists, and hyperlinks. See [here](https://docs.microsoft.com/en-us/adaptive-cards/authoring-cards/text-features#markdown) for complete details on what Markdown features are supported.
 
 ### Notes
 
@@ -199,7 +201,7 @@ Create two Teams app packages: one for end-users to install personally, and one 
 * Name this package `faqplusv2-enduser.zip`, so you know that this is the app for end-users.
 * Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.
 
-[/Images/file-explorer.png | File explorer]]
+[[/Images/file-explorer.png | File explorer]]
 
 7. Delete the `manifest.json` file.
 
@@ -219,4 +221,4 @@ Repeat the steps above but with the file `Manifest\manifest_sme.json`. Name the 
 
 # Troubleshooting
 
-Please see our [Troubleshooting](/wiki/Troubleshooting.md) page.
+Please see our [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-apps-faqplusv2/wiki/Troubleshooting.md) page.
