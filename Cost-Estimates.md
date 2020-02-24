@@ -33,9 +33,9 @@ The recommended SKUs for a production environment are:
 
 **Blob data operations**:
 
-	* Blob storage is called when messaging extension is used. 
-	* Total number of read calls in storage = 4 calls/hour(Azure Function) * 24 hours/day * 30 days = 2880
-	* Total number of write calls in storage =  4 calls/hour(Azure Function) * 24 hours/day * 30 days = 2880 
+* Blob storage is called when messaging extension is used. 
+* Total number of read calls in storage = 4 calls/hour(Azure Function) * 24 hours/day * 30 days = 2880
+* Total number of write calls in storage =  4 calls/hour(Azure Function) * 24 hours/day * 30 days = 2880 
 
 ## Estimated cost
 
