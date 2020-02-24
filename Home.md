@@ -6,7 +6,7 @@ FAQ Plus bot is a friendly Q&A bot that brings a human in the loop when it is un
 
 **Applicable scenarios:** FAQ Plus works really well for light weight QnA and help desk scenarios. It also works well to provide quick support when launching new projects/initiatives in the organization.
 
-**Earlier release of FAQ Plus has following features:**
+**FAQ Plus has following features:**
 
 *	An Enduser interacting with FAQ Plus:
 
@@ -19,13 +19,14 @@ FAQ Plus bot is a friendly Q&A bot that brings a human in the loop when it is un
 **FAQ Plus [Version 2] adds the following new capabilities on top of existing features**
 
 Members of the experts team will now be able to
-- Added a new QnA pair to the Knowledge base directly using the Messaging extension
-- Perform CRUD operations on the QnA pairs added through the bot
-- View names of individuals who updated a QnA pair
-- Configure the answer to show up as a adaptive card with additional details like Title, Subtitle, Image etc instead of the usual text based answer
+- add a new QnA pair to the Knowledge base directly using Messaging extension
+- edit and delete QnA pairs added through the bot
+- track history of experts updating QnA pair
+- configure the answer to show up as a adaptive card with additional details like Title, Subtitle, Image, etc. instead of usual text based answer
 
 
-Please refer the following documentation links for further details related to the app
+
+Please refer the following documentation links for further details related to the app:
 
 - [Solution overview](Solution-Overview)
 	- [Data stores](Data-Stores)
