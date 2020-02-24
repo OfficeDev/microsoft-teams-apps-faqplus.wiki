@@ -17,7 +17,7 @@ The FAQ Plus app logs following events:
 - Basic user info: `UserAadObjectId`
 - Context of how it was invoked: `ConversationType`
 
-`customEvents`:
+`Logging`:
 - CRUD operations logging.
 
 *Application Insights queries:*
@@ -75,7 +75,7 @@ traces
 ```
 For e.g.: trace showing the total number of times feedback card is sent.
 
-![trace_example](/Wiki/Images/trace_example.png)
+![trace_example](https://github.com/OfficeDev/microsoft-teams-apps-faqplusv2/wiki/Images/trace_example.png)
 
 The **Configurator** app with Application Insights to gather event activity analytics, as described [here]((https://docs.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)).
 
