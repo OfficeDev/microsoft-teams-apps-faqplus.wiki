@@ -1,4 +1,4 @@
-## Scenario 1:
+## Scenario 1
 
 Customize the app to have a different name depending on the team it is installed in - For ex: IT aka Contoso IT Support.
  
@@ -13,7 +13,7 @@ Customize the app to have a different name depending on the team it is installed
 - Change the welcome message as desired in the configurator web app.
 
 
-## Scenario 2:
+## Scenario 2
 
 Configure the bot to use an existing knowledge base with QnA pairs instead of a raw vanilla knowledge base.
 
