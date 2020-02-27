@@ -16,4 +16,4 @@
 
 	* Leverage the 'Help Tab'. Use this tab to document process you'd like your end-users to follow. For example, giving them a lay of the land on what kind of questions they can ask and under what conditions they should escalate to asking an expert are good candidates for such content.
 
-* **Configuring answers as rich cards instead of normal text based answers:** The knowledge base quality can be enhanced by configuring answers using rich cards, to provide additional information such as image, article url pertaining to question. Some of fields in the rich card support markdown to emphasize the message, keywords.
+* **Configuring answers as rich cards instead of normal text based answers:** The knowledge base quality can be enhanced by configuring answers as rich cards to provide additional information such as title, image, supporting article link etc. Text based fields in the rich card support markdown to emphasize the message for end-users.
