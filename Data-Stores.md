@@ -47,7 +47,7 @@ The **TicketInfo** table stores data about tickets (or requests) that are posted
 |LastModifiedByName|The name of the expert who recently updated the ticket.
 |LastModifiedByObjectId|The AAD Object ID of the expert who recently updated the ticket.
 |UserQuestion|The original question that has been asked by the end-user.
-|KbEntryAnswer|The answer that is stored in the knowledge base.
+|KnowledgeBaseAnswer|The answer that is stored in the knowledge base.
 
 ## ActivityEntity Table 
 
