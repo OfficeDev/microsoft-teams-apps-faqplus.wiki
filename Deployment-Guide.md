@@ -65,7 +65,7 @@ We recommend that you copy these values into a text file, using an application l
 
 2. When prompted, log in to your Azure subscription.
 
-3. Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
+3. Azure will create a "Custom deployment" (also known as Template deployment; deploy using custom templates) based on the ARM template and ask you to fill in the template parameters.
 
 4. Select a subscription and resource group.
      * We recommend creating a new resource group.
