@@ -127,6 +127,7 @@ We recommend that you copy these values into a text file, using an application l
 
 # Step 4: Create the QnA Maker knowledge base
 
+Before executing this step, make sure you have access to the Azure subscription in which the ARM template was deployed in previous steps. 
 Create a knowledge base, following the instructions in the [QnA Maker documentation](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/tutorials/create-publish-query-in-portal#create-a-knowledge-base).
 
 Skip the step, "Create a QnA service in Microsoft Azure", because the ARM template that you deployed in Step 2 "Deploy to your Azure subscription" already created the QnA service. Proceed directly to the next step, "Connect your QnA service to your KB".
