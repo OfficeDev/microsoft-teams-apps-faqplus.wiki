@@ -1,4 +1,4 @@
-# FAQ Plus [Version 2]
+## FAQ Plus
 
 Chatbots are an easy way to provide answers to frequently asked questions by end-users. However, most chatbots fail to engage with end-users in meaningful way because there is no human in the loop when the chatbot fails. 
 
@@ -16,7 +16,7 @@ FAQ Plus bot is a friendly Q&A bot that brings a human in the loop when it is un
 
 ![FAQ Plus in action (experts view)](https://github.com/OfficeDev/microsoft-teams-faqplusplus-app/wiki/images/FAQPlusExperts.gif)
 
-**FAQ Plus [Version 2] adds the following new capabilities on top of existing features**
+**FAQ Plus adds the following new capabilities on top of existing features**
 
 Members of the experts team will now be able to
 - add a new QnA pair to the Knowledge base directly using Messaging extension
