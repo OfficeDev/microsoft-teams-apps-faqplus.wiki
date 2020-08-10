@@ -31,7 +31,7 @@ Register two Azure AD applications in your tenant's directory: one for the bot, 
 
 3. Click on the "Register" button.
 
-4. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
+4. When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID** and **Directory (tenant) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
 
 ![Azure overview page](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Images/multitenant_app_overview.png)
 
@@ -86,7 +86,7 @@ We recommend that you copy these values into a text file, using an application l
 
 	3. **Config App Client Id**: The application (client) ID of the configuration app
 
-	4. **Tenant Id**: The tenant ID above
+	4. **Tenant Id**: The tenant ID registered in Step 1. If your Microsoft Teams tenant is same as Azure subscription tenant, then we would recommend to keep the default values.
 
 Make sure that the values are copied as-is, with no extra spaces. The template checks that GUIDs are exactly 36 characters.
 
