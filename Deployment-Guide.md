@@ -9,7 +9,7 @@ To begin, you will need:
 	* Azure storage account
 	* Azure search
 	* Azure function
-	* QnAMaker cognitive service
+	* QnA Maker cognitive service
 	* Application Insights  
 * A team in Microsoft Teams with your group of experts. (You can add and remove team members later!)
 * A copy of the FAQ Plus app GitHub repo (https://github.com/OfficeDev/microsoft-teams-apps-faqplus)
@@ -89,7 +89,7 @@ We recommend that you copy these values into a text file, using an application l
 
 	3. **Config App Client Id**: The application (client) ID of the configuration app
 
-	4. **Tenant Id**: The tenant ID registered in Step 1. If your Microsoft Teams tenant is the same as Azure subscription tenant, then we would recommend keeping the default values.
+	4. **Tenant Id**: The tenant ID registered in Step 1. If your Microsoft Teams tenant is the same as the Azure subscription tenant, then we would recommend keeping the default values.
 
 Make sure that the values are copied as-is, with no extra spaces. The template checks that GUIDs are exactly 36 characters.
 
