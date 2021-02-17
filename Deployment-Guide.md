@@ -244,7 +244,7 @@ Create two Teams app packages: one for end-users to install personally, and one 
 
 3. Install the experts' app (the `faqplus-experts.zip` package) to your team of subject-matter experts. This **MUST** be the same team that you selected in Step 5.3 above.
 
-* We recommend using [app permission policies](https://docs.microsoft.com/en-us/microsoftteams/teams-app-permission-policies) to restrict access to this app to the members of the experts' team.
+**NOTE:** Do NOT use permission policies to restrict the experts' app to the members of the subject matter experts team. Teams does not support applying different policies to the same bot via two different app packages. If you do this, you may find that the end-user app does not respond to some users.
 
 4. Install the end-user app (the `faqplus-enduser.zip` package) to your users.
 
