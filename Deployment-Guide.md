@@ -230,7 +230,7 @@ Create two Teams app packages: one for end-users to install personally, and one 
 10. Save and Rename `manifest_sme.json` file to a file named `manifest.json`.
 
 11. Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
-* Name this package `faqplus-experts.zip`, so you know that this is the app for end-users.
+* Name this package `faqplus-experts.zip`, so you know that this is the app for experts.
 * Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.
 ![File Explorer](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Images/file-explorer.png)
 
