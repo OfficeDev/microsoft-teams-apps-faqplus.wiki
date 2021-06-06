@@ -8,7 +8,7 @@ Microsoft Cloud for Government provides a comprehensive cloud platform designed 
 
 Depending on the cloud offerings that are used, there are differences to consider in terms of service availability and URLs to access and manage those services. Here is a global representation of these different configuration across Office 365, Azure and Power Platform for Commercial and US Gov cloud offerings. 
 
- [[/Images/GCCHigh1.PNG|GCCHigh1]]
+ [[/Images/GCCHigh1.png|GCCHigh1]]
 
 If you need more information on these offerings for US Sovereign Cloud, please refer to the following article - https://aka.ms/AA632wo 
 
@@ -126,7 +126,7 @@ To register a bot as an application in Microsoft Teams, the bot needs to be regi
 
 Here is a high-level representation for the hybrid deployment.
 
-  [[/Images/GCCHigh2.PNG|GCCHigh2]]
+  [[/Images/GCCHigh2.png|GCCHigh2]]
 
 The hybrid deployment guide considers these multiple Azure subscriptions and Azure AD tenant. It also details the sequence and order of deployment of these resources.
 
