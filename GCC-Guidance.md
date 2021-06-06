@@ -1,6 +1,6 @@
 # How to choose the deployment procedure appropriate for your configuration?
 
-> **Note** : this guide is intended for customers requiring the deployment of FAQ Plus of Office 365 Governement Community Cloud (aka GCC) only - The standard deployment for Azure AD Commercial tenant is located [here](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Deployment-Guide) 
+> **Note** : This guide is intended for customers requiring the deployment of FAQ Plus of Office 365 Government Community Cloud (aka GCC) only - The standard deployment for Azure AD Commercial tenant is located [here](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Deployment-Guide) 
 
 Microsoft provides different cloud offering across Office 365, Azure or the Power Platform to meet customers compliance and regulation requirements. While the global Office 365 and Azure flavors, referred as “Commercial” cloud, are the default and most used environments, customers can choose other alternatives that we’ll refer as Microsoft Cloud for Government.
 
@@ -16,16 +16,15 @@ If you need more information on these offerings for US Sovereign Cloud, please r
 
 ### Check 1 - Identify your Office 365 configuration.
 
-*	From a web browser, go to https://gettenantpartitionweb.azurewebsites.net/ 
-*	Enter the name of your Azure AD tenant – e.g. contoso.onmicrosoft.com.
-*	Press “Lookup tenant” and check the results.
+- From a web browser, go to https://gettenantpartitionweb.azurewebsites.net/ 
+- Enter the name of your Azure AD tenant – e.g. contoso.onmicrosoft.com.
+- Press “Lookup tenant” and check the results.
  
-
 |Lookup Results|Mapping|
 |-----------|---------
 |Azure AD Instance: Azure AD Global, Tenant Scope: Not applicable |O365 Commercial|
 |Azure AD Instance: Azure AD Global, Tenant Scope: GCC (Moderate)|O365 GCC|
-|Azure AD Instance: Azure AD Government,Tenant Scope: GCC High|O365 GCC-H|
+|Azure AD Instance: Azure AD Government, Tenant Scope: GCC High|O365 GCC-H|
 
 Save this value as the result for Check 1
 
@@ -108,7 +107,6 @@ Before deploying a Teams app template to your Azure Government subscription, mak
 |O365 GCC-H|Power Platform GCC-H|Yes|Standard (5) (6)
 |O365 DoD|Power Platform DoD|Not Supported|Not Available (7)
 
-
 (5)	Use the standard deployment procedure – Depending on the pre-requisites and services used on the Power Platform, some Teams app template may not be available for O365 GCC/GCC-H. A complete list of O365 and Power Platform services available on Office 365 Gov and service plan is available here -
 
 [Office 365 US Government - Service Descriptions | Microsoft Docs](https://docs.microsoft.com/en-us/office365/servicedescriptions/office-365-platform-service-description/office-365-us-government/office-365-us-government)
@@ -116,14 +114,13 @@ Before deploying a Teams app template to your Azure Government subscription, mak
 (6)	For Teams app templates that require Dataverse for Teams in GCC/GCC-H, you will need an additional stand-alone license for Power Apps. This is a current limit.
 
 (7)	Power Platform is not available on O365 DoD and is therefore out of scope.	
-
  
 # What is “hybrid deployment”?
 
 In this setup, the Office 365 users and Microsoft Teams service are hosted in a different Azure AD tenant as the Azure resources. Also, both O365 and Azure use a Government Cloud:
 
-*	Office 365 with a GCC Azure AD tenant 
-*	Azure Government (https://portal.azure.us) associated to its GCC-H Azure AD tenant
+- Office 365 with a GCC Azure AD tenant 
+- Azure Government (https://portal.azure.us) associated to its GCC-H Azure AD tenant
 
 To register a bot as an application in Microsoft Teams, the bot needs to be registered on the Azure Bot Service. This Azure Bot Service also needs to be deployed on an Azure subscription that is linked to the Azure AD tenant where your O365 users and Microsoft Teams service are. This is what we call the hybrid deployment.
 
@@ -134,7 +131,6 @@ Here is a high-level representation for the hybrid deployment.
 The hybrid deployment guide considers these multiple Azure subscriptions and Azure AD tenant. It also details the sequence and order of deployment of these resources.
 
 **Note** : Azure Bot Service is only here to register your application as a bot in your Microsoft Teams environment. It is also used to activate SSO when needed, using the same Azure AD tenant where your O365 users are. There is no conversation data or attachments that transit via the Azure Bot Service deployed on Azure Commercial: all communications are in direct transit (https) between your Microsoft Teams service in GCC and the application bot hosted on Azure Government.
-
 
 # Deployment in O365 GCC tenant and Azure Commercial subscription
 
@@ -148,19 +144,19 @@ For hybrid deployment, follow these deployment guide steps.
 
 To begin, you will need: 
 
-* An Azure Governement subscription where you can create the following resources:  
- 	* App Service
-	* App Service plan
-	* Azure storage account
-	* Azure Search
-	* Azure Function
-	* QnA Maker cognitive service
-	* Application Insights  
-* An Azure Commercial subscription where you can create the following resources:  
-    * Bot Channels Registration	
-* A team in Microsoft Teams GCC with your group of experts. (You can add and remove team members later!)
-* A reasonable set of Question and Answer pairs to set up the knowledge base for the bot.
-* A copy of the FAQ Plus app GitHub repo (https://github.com/OfficeDev/microsoft-teams-apps-faqplus)
+- An Azure Governement subscription where you can create the following resources:  
+ 	- App Service
+	- App Service plan
+	- Azure storage account
+	- Azure Search
+	- Azure Function
+	- QnA Maker cognitive service
+	- Application Insights  
+- An Azure Commercial subscription where you can create the following resources:  
+    - Bot Channels Registration	
+- A team in Microsoft Teams GCC with your group of experts. (You can add and remove team members later!)
+- A reasonable set of Question and Answer pairs to set up the knowledge base for the bot.
+- A copy of the FAQ Plus app GitHub repo (https://github.com/OfficeDev/microsoft-teams-apps-faqplus)
 
 # Deployment Steps for hybrid mode
 
@@ -197,20 +193,20 @@ Verify that you are on the same Azure AD tenant than your O365 users and where M
 
 At this point you have 4 unique values:
 
-* Application (botclientId) ID for the bot
-* Client secret for the bot
-* Application (configAppClientId) ID for the configuration app
-* Directory (tenant) ID, which is the same for both apps
+- Application (botclientId) ID for the bot
+- Client secret for the bot
+- Application (configAppClientId) ID for the configuration app
+- Directory (tenant) ID, which is the same for both apps
 
 We recommend that you copy these values into a text file, using an application like Notepad. We will need these values later.
 
 ![Configuration step 3](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Images/azure-config-app-step3.png)
 
-## Step 2: Deploy bots to your Azure Commercial subscription
+## Step 2: Deploy bot to your Azure Commercial subscription
 
 1. Click on the "Deploy to Azure" button below.
 
-[![Deploy To Azure Commercial](https://raw.githubusercontent.com/Azure/azure-quickstart-templates/master/1-CONTRIBUTION-GUIDE/images/deploytoazure.svg?sanitize=true)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-faqplus-hybrid%2Fmaster%2FDeployment%2Fazuredeploy.json)
+[![Deploy To Azure Commercial](https://raw.githubusercontent.com/Azure/azure-quickstart-templates/master/1-CONTRIBUTION-GUIDE/images/deploytoazure.svg?sanitize=true)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-faqplus-hybrid%2Fmaster%2FDeployment%2FGCC%2Fbotazuredeploy.json)
 
 2. When prompted, log in to your **Azure Commercial subscription**.
 3. Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
@@ -229,7 +225,6 @@ We recommend that you copy these values into a text file, using an application l
 10. Once the deployment has finished, you would be directed to a page that has the following fields:
     - botId - This is the Microsoft Application ID for the FAQ Plus bot.
 	- appDomain - This is the base domain for the FAQ Plus Bot.
-	- configurationAppUrl - This is the URL for the configuration web application.
 
 11. Search for Bot Service created by ARM template. Name of Bot Service will be base resource name which was provided earlier.
 
@@ -240,7 +235,7 @@ We recommend that you copy these values into a text file, using an application l
 ## Step 3: Deploy remaining resources to your Azure Government subscription
 1. Click on the "Deploy to Azure" button below.
 
-[![Deploy To Azure Gov](https://raw.githubusercontent.com/Azure/azure-quickstart-templates/master/1-CONTRIBUTION-GUIDE/images/deploytoazure.svg?sanitize=true)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-faqplus-hybrid%2Fmaster%2FDeployment%2Fazuredeploy-gcc-h.json) 
+[![Deploy To Azure Gov](https://raw.githubusercontent.com/Azure/azure-quickstart-templates/master/1-CONTRIBUTION-GUIDE/images/deploytoazure.svg?sanitize=true)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-faqplus-hybrid%2Fmaster%2FDeployment%2FGCC%2Fotherresourcesazuredeploy-gcc-h.json) 
 
 2. When prompted, log in to your **Azure Government subscription**.
 3. Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
@@ -270,7 +265,6 @@ We recommend that you copy these values into a text file, using an application l
 7. If you wish to change the Git repo Url from the defaults, modify the corresponding template parameters.
 8. Click on "Review+Create" to start the deployment.It will validate the parameters provided in the template. Once the validation is passed,click on create to start the deployment.
 9. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take more than 20 minutes for the deployment to finish.
-
 
 ## Step 4: Set up authentication for the configuration app
 
@@ -311,9 +305,9 @@ We recommend that you copy these values into a text file, using an application l
 
 3. Use the following values when connecting to the QnA service:
 
-	* **Microsoft Azure Directory ID**: The tenant associated with the Azure subscription used for Step 3.
-	* **Azure subscription name**: The Azure subscription to which the ARM template was deployed in Step 3.
-	* **Azure QnA service**: The QnA service was created during the deployment. This is the same as the "Base resource name"; for example, if you chose "contosofaqplus" as the base name, the QnA Maker service will be named `contosofaqplus`.
+	- **Microsoft Azure Directory ID**: The tenant associated with the Azure subscription used for Step 3.
+	- **Azure subscription name**: The Azure subscription to which the ARM template was deployed in Step 3.
+	- **Azure QnA service**: The QnA service was created during the deployment. This is the same as the "Base resource name"; for example, if you chose "contosofaqplus" as the base name, the QnA Maker service will be named `contosofaqplus`.
 
 ![Screenshot of settings](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/media/qnamaker-tutorial-create-publish-query-in-portal/create-kb-step-2.png)
 
@@ -364,13 +358,10 @@ Create two Teams app packages: one for end-users to install personally, and one 
 
 2. Change the placeholder fields in the manifest to values appropriate for your organization.
 
-* `developer.name` ([What's this?](https://docs.microsoft.com/en-us/microsoftteams/platform/resources/schema/manifest-schema#developer))
-
-* `developer.websiteUrl`
-
-* `developer.privacyUrl`
-
-* `developer.termsOfUseUrl`
+- `developer.name` ([What's this?](https://docs.microsoft.com/en-us/microsoftteams/platform/resources/schema/manifest-schema#developer))
+- `developer.websiteUrl`
+- `developer.privacyUrl`
+- `developer.termsOfUseUrl`
 
 3. Replace all the occurrences of `<<botId>>` placeholder to your Azure AD application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
 
@@ -379,8 +370,8 @@ Create two Teams app packages: one for end-users to install personally, and one 
 5. Save and Rename `manifest_enduser.json` file to a file named `manifest.json`.
 
 6. Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
-* Name this package `faqplus-enduser.zip`, so you know that this is the app for end-users.
-* Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.
+- Name this package `faqplus-enduser.zip`, so you know that this is the app for end-users.
+- Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.
 ![File Explorer](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Images/file-explorer.png)
 
 7. Rename the `manifest.json` file to `manifest_enduser.json` for reusing the file.
@@ -412,4 +403,4 @@ Create two Teams app packages: one for end-users to install personally, and one 
 
 ## Troubleshooting
 
-Please see our [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Troubleshooting) page.
+P	lease see our [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Troubleshooting) page.
