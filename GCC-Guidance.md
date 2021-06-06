@@ -403,4 +403,4 @@ Create two Teams app packages: one for end-users to install personally, and one 
 
 ## Troubleshooting
 
-P	lease see our [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Troubleshooting) page.
+Please see our [Troubleshooting](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Troubleshooting) page.
