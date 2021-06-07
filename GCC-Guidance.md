@@ -206,7 +206,7 @@ We recommend that you copy these values into a text file, using an application l
 
 1. Click on the "Deploy to Azure" button below.
 
-[![Deploy To Azure Commercial](https://raw.githubusercontent.com/Azure/azure-quickstart-templates/master/1-CONTRIBUTION-GUIDE/images/deploytoazure.svg?sanitize=true)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-faqplus-hybrid%2Fmaster%2FDeployment%2FGCC%2Fbotazuredeploy.json)
+[![Deploy To Azure Commercial](https://raw.githubusercontent.com/Azure/azure-quickstart-templates/master/1-CONTRIBUTION-GUIDE/images/deploytoazure.svg?sanitize=true)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-faqplus%2Fmaster%2FDeployment%2FGCC%2Fbotazuredeploy.json)
 
 2. When prompted, log in to your **Azure Commercial subscription**.
 3. Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
@@ -235,7 +235,7 @@ We recommend that you copy these values into a text file, using an application l
 ## Step 3: Deploy remaining resources to your Azure Government subscription
 1. Click on the "Deploy to Azure" button below.
 
-[![Deploy To Azure Gov](https://raw.githubusercontent.com/Azure/azure-quickstart-templates/master/1-CONTRIBUTION-GUIDE/images/deploytoazure.svg?sanitize=true)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-faqplus-hybrid%2Fmaster%2FDeployment%2FGCC%2Fotherresourcesazuredeploy-gcc-h.json) 
+[![Deploy To Azure Gov](https://raw.githubusercontent.com/Azure/azure-quickstart-templates/master/1-CONTRIBUTION-GUIDE/images/deploytoazure.svg?sanitize=true)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-apps-faqplus%2Fmaster%2FDeployment%2FGCC%2Fotherresourcesazuredeploy.json) 
 
 2. When prompted, log in to your **Azure Government subscription**.
 3. Azure will create a "Custom deployment" based on the ARM template and ask you to fill in the template parameters.
