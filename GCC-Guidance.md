@@ -19,9 +19,9 @@ If you need more information on these offerings for US Sovereign Cloud, please r
 - From a web browser, go to https://gettenantpartitionweb.azurewebsites.net/ 
 - Enter the name of your Azure AD tenant – e.g. contoso.onmicrosoft.com.
 - Press “Lookup tenant” and check the results.
- 
+
 |Lookup Results|Mapping|
-|-----------|---------
+|-----------|---------|
 |Azure AD Instance: Azure AD Global, Tenant Scope: Not applicable |O365 Commercial|
 |Azure AD Instance: Azure AD Global, Tenant Scope: GCC (Moderate)|O365 GCC|
 |Azure AD Instance: Azure AD Government, Tenant Scope: GCC High|O365 GCC-H|
@@ -228,7 +228,8 @@ We recommend that you copy these values into a text file, using an application l
 
 11. Search for Bot Service created by ARM template. Name of Bot Service will be base resource name which was provided earlier.
 
-12. Click on Channels in Settings section of Bot Services and click on Microsoft Teams Channel. Inside Messaging section, select "Microsoft Teams for Government" radiobutton. Click on Save button.
+12. Click on Channels in Settings section of Bot Services and click on "Edit" button for Microsoft Teams Channel. Click on Delete Channel.
+13. Once deleted, click on "Configure Microsoft Teams Channel" icon inside "Add a featured Channel". Select "Microsoft Teams for Government" and click on Save.
 
 [[/Images/BotChannelGovernment.PNG|Add channel to bot]]
 
