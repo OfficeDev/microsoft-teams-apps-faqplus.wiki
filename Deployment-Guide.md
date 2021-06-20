@@ -99,13 +99,11 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 
 8. If you wish to change the app name, description, and icon from the defaults, modify the corresponding template parameters.
 
-9. Agree to the Azure terms and conditions by clicking on the checkbox "I agree to the terms and conditions stated above" located at the bottom of the page.
+9. Click on "Review + create" to start the deployment. It will validate the parameters provided in the template. Once the validation is passed, click on create to start the deployment.
 
-10. Click on "Review + create" to start the deployment. It will validate the parameters provided in the template. Once the validation is passed, click on create to start the deployment.
+10. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take more than 10 minutes for the deployment to finish.
 
-11. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take more than 10 minutes for the deployment to finish.
-
-12. Once the deployment has finished, you would be directed to a page that has the following fields:
+11. Once the deployment has finished, you would be directed to a page that has the following fields:
 * botId - This is the Microsoft Application ID for the FAQ Plus bot.
 * appDomain - This is the base domain for the FAQ Plus Bot.
 * configurationAppUrl - This is the URL for the configuration web application.
