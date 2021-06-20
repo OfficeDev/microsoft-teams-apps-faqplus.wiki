@@ -220,7 +220,7 @@ We recommend that you copy these values into a text file, using an application l
     - Bot Client ID: The application (client) ID of the Microsoft Teams Bot app
 	     - Make sure that the values are copied as-is, with no extra spaces. The template checks that GUIDs are exactly 36 characters.
 7. If you wish to change the app name, description, and icon from the defaults, modify the corresponding template parameters.
-8. Click on "Review+Create" to start the deployment. It will validate the parameters provided in the template .Once the validation is passed, click on create to start the deployment.
+8. Click on "Review + create" to start the deployment. It will validate the parameters provided in the template. Once the validation is passed, click on create to start the deployment.
 9. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take more than 10 minutes for the deployment to finish.
 10. Once the deployment has finished, you would be directed to a page that has the following fields:
     - botId - This is the Microsoft Application ID for the FAQ Plus bot.
@@ -264,7 +264,7 @@ We recommend that you copy these values into a text file, using an application l
         * You can change this list later by going to the configuration app service's "Configuration" blade.
 	-  Make sure that the values are copied as-is, with no extra spaces.The template checks that GUIDs are exactly 36 characters. 
 7. If you wish to change the Git repo Url from the defaults, modify the corresponding template parameters.
-8. Click on "Review+Create" to start the deployment.It will validate the parameters provided in the template. Once the validation is passed,click on create to start the deployment.
+8. Click on "Review + create" to start the deployment. It will validate the parameters provided in the template. Once the validation is passed, click on create to start the deployment.
 9. Wait for the deployment to finish. You can check the progress of the deployment from the "Notifications" pane of the Azure Portal. It can take more than 20 minutes for the deployment to finish.
 
 ## Step 4: Set up authentication for the configuration app
