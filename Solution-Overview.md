@@ -4,11 +4,13 @@ The **FAQ Plus** application has the following main components:
 
 * **QnA Maker**: Resources that comprise the QnAMaker service, which implements the "FAQ" part of the application. The installer creates a [knowledge base](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/concepts/knowledge-base) using the [tools](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/concepts/development-lifecycle-knowledge-base) provided by QnAMaker.
 
-* **FAQ Plus Bot**: The bot serves both end-users and experts team
-	* The knowledge base (KB) in QnA Maker is presented to end-user in a 1:1 conversational bot interface. Through the bot, end-user can ask the question to bot, escalate to a designated experts team, send feedback about the app, or give feedback on specific answers.
+* **FAQ Plus Expert Bot**: The bot serves experts team
 	* The experts team receives notifications from the bot when end-users ask questions to expert or create feedback items. The bot tracks questions in a simple "ticketing system", with a basic life cycle of Unassigned -> Assigned to expert -> Closed. The bot notifies both the end-user and the experts team as the request changes states.
 	* Using the bot, members of the experts team can add QnA to the existing knowledge base.
-	* The same bot also implements a messaging extension that lets members of the expert team search for tickets or questions in the knowledge base.
+	* The bot also implements a messaging extension that lets members of the expert team search for tickets or questions in the knowledge base.
+
+* **FAQ Plus User Bot**: The bot serves both end-users and experts team
+	* The knowledge base (KB) in QnA Maker is presented to end-user in a 1:1 conversational bot interface. Through the bot, end-user can ask the question to bot, escalate to a designated experts team, send feedback about the app, or give feedback on specific answers.
 
 * **Blob Storage** : The knowledge base with QnA and associated metadata is stored in blob storage by Azure function. The same is shown by messaging extension for respective section and search categories using Azure search service.
 
