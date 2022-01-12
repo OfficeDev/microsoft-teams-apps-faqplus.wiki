@@ -36,7 +36,7 @@ Please follow below steps to deploy app template:
    - Open a new PowerShell window and in administrator mode. Go to the path of deploy.ps1 script file again. 
 
 * Fill-in the Deployment\Parameters.json file with required parameters values for the script. Replace `<<`value`>>` with the correct value for each parameter.
-![Screenshot of parameters file](/Wiki/Images/parameters-file.png)
+![Screenshot of parameters file](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/Wiki/Images/parameters-file.png)
 
 The script requires the following parameters:
 
