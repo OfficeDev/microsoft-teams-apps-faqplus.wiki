@@ -23,7 +23,7 @@ To begin, you will need:
 Please follow below steps to deploy app template:
 
 * Download the whole solution folder from [GitHub](https://github.com/OfficeDev/microsoft-teams-apps-faqplus)
-![Screenshot of code download](/Wiki/Images/download-repo-github.png)
+![Screenshot of code download](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Images/download-repo-github.png)
 * Open the PowerShell in **administrator** mode
 * Navigate to [deploy.ps1](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/blob/master/Deployment/deploy.ps1) in your local machine.
 	* cd `<`PathToLocalFolder`>`\Deployment
