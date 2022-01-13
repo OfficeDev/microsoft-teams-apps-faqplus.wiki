@@ -18,7 +18,7 @@ To begin, you will need:
 
 ## Step 1: Deploy to your Azure subscription
 
-** For manual deployment (old approach) please use this [deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Deployment-Guide-manual.md).
+** For manual deployment (old approach) please use this [deployment guide](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Deployment-Guide-manual).
 
 Please follow below steps to deploy app template:
 
