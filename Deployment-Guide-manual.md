@@ -15,7 +15,7 @@ To begin, you will need:
 * A copy of the FAQ Plus app GitHub repo (https://github.com/OfficeDev/microsoft-teams-apps-faqplus)
 * A reasonable set of Question and Answer pairs to set up the knowledge base for the bot.
 
-If you already have an older version of FAQ+ app installed, please follow the ![Migration Guide](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Migration-Guide-manual) for manual deployment.
+If you already have an older version of FAQ+ app installed, please follow the [Migration Guide](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Migration-Guide-manual) for manual deployment.
 
 ## Step 1: Register Azure AD applications
 
