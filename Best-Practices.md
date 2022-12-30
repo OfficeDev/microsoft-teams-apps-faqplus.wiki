@@ -24,4 +24,4 @@
 
 * **Configuring answers as rich cards instead of usual text based answers:** The knowledge base quality can be enhanced by configuring answers as rich cards to provide additional information such as title, image, supporting article link etc. Text based fields in the rich card support markdown to emphasize the message for end-users.
 
-    ![Rich card field mapping](/Wiki/Images/FAQPlus_QnA_fieldmapping.png)
+    ![Rich card field mapping](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Images/FAQPlus_QnA_fieldmapping.png)

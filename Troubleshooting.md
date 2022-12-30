@@ -30,7 +30,7 @@ Exception calling "AcquireAccessToken" with "1" argument(s): "multiple_matching_
 
 #### Description
 
-![Screenshot of consent error](/Wiki/Images/ad-app-consent-error.png)
+![Screenshot of consent error](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesad-app-consent-error.png)
 
 The apps created by this app template requires an admin consent for "User.Read" graph permission so it can operate correctly.
 
@@ -43,7 +43,7 @@ Errors: Forbidden({"ClassName":"Microsoft.Portal.Framework.Exceptions.ClientExce
 
 Please ask your tenant administrator to consent the "User.Read" permission for both apps (bot app, config app).
 
-![Apps Admin Consent](/Wiki/Images/app-admin-consent.png)
+![Apps Admin Consent](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesapp-admin-consent.png)
 
 
 **5. Error when attempting to reuse a Microsoft Azure AD application ID for the bot registration**
@@ -122,7 +122,7 @@ If the error specifies as related to folder structure then make sure the that th
 
 This happens when the user alias is not a part of the UPN admin list of the config web application.
 
-![Screenshot of access issue](/Wiki/Images/user-not-in-upn-list.png)
+![Screenshot of access issue](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesuser-not-in-upn-list.png)
 
 #### Fix
 
