@@ -24,7 +24,7 @@ Please follow below steps to deploy app template:
 
 * Download the whole solution folder from [GitHub](https://github.com/OfficeDev/microsoft-teams-apps-faqplus)
 
-	![Screenshot of code download](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesdownload-repo-github.png)
+	![Screenshot of code download](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesdownload-repo-github.png)
 
 * Open the PowerShell in **administrator** mode
 * Navigate to [deploy.ps1](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/blob/master/Deployment/deploy.ps1) in your local machine.
@@ -38,18 +38,18 @@ Please follow below steps to deploy app template:
    - Open a new PowerShell window and in administrator mode. Go to the path of deploy.ps1 script file again. 
 
 * Fill-in the Deployment\Parameters.json file with required parameters values for the script. Replace `<<`value`>>` with the correct value for each parameter.
-![Screenshot of parameters file](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesparameters-file.png)
+![Screenshot of parameters file](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesparameters-file.png)
 
 The script requires the following parameters:
 
 * TenantId - Id of the tenant where this app would be used (If you are not sure how to get Tenant ID, please check Azure Active Directory in Azure Portal. Under Manage, click Properties. The tenant ID is shown in the Directory ID box). e.g 98f3ece2-3a5a-428b-aa4f-4c41b3f6eef0
-![Screenshot of Azure Active Directory](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesazure-active-directory.png)
-![Screenshot of Tenant Info](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesfetch-tenant-id.png)
+![Screenshot of Azure Active Directory](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesazure-active-directory.png)
+![Screenshot of Tenant Info](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesfetch-tenant-id.png)
 
 
 * SubscriptionId - Azure subscription to deploy the solution to (MUST be associated with the Azure AD of the Office 365 tenant that you wish to deploy this solution to.) e.g. 22f602c4-1b8f-46df-8b73-45d7bdfbf58e
-![Screenshot of Subscription](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagessubscriptions_blade.png)
-![Screenshot of Subscription](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagessubscriptions_id.png)
+![Screenshot of Subscription](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagessubscriptions_blade.png)
+![Screenshot of Subscription](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagessubscriptions_id.png)
 
 * SubscriptionTenantId - Id of the tenant where all the resources would be deployed. It is the tenant Id of above subscription.
 
@@ -97,23 +97,23 @@ The script has some optional parameters with default values. You can change the 
 
 
 *The script will prompt for login thrice during execution, once to get access to the Azure subscription, the other to get access to AAD where app template would be used, and the last one to get access to Azure subscription again. Please login using an account that has **contributor** role or higher. If the tenantId and subscriptionTenantId are same, the script wouls prompt for login only once.*
-![Screenshot of Authentication Window](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesauth-window.png)
+![Screenshot of Authentication Window](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesauth-window.png)
 
-![Screenshot of Authentication Window](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesauth-window-browser.png)
+![Screenshot of Authentication Window](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesauth-window-browser.png)
 
 *The script will prompt for login with Azure subscription. Login using account that has Azure subscription.*
 
 *Then the script will validate the existence of Azure resources in the selected region and whether the resources names are available or not. If resources with same name already exist, the script will show a confirmation box to proceed with updating existing resources.*
-![Screenshot of Resources Update Confirmation](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesupdate-resources-confirmation.png)
+![Screenshot of Resources Update Confirmation](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesupdate-resources-confirmation.png)
 
 *If Azure AD applications already exist on tenant, The script will show confirmation dialog to update current applications' configurations.*
-![Screenshot of Apps Update Confirmation](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesad-app-update-confirmation.png)
+![Screenshot of Apps Update Confirmation](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesad-app-update-confirmation.png)
 
 *The script will prompt for login using account where the app template would be used. It creates three AAD apps - Expert, User, and Configuration. Once these apps are created, it logs out of this account. If the tenantId and subscriptionTenantId are same, it would create all without this login.*
-![Screenshot of Apps Creation](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesscript-app-creation.png)
+![Screenshot of Apps Creation](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesscript-app-creation.png)
 
 *The script will again prompt for login with Azure subscription. Login using account that has Azure subscription. If the tenantId and subscriptionTenantId are same, it would skip this login*
-![Screenshot of Azure Subscription](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesscript_login_aad.png)
+![Screenshot of Azure Subscription](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesscript_login_aad.png)
 
 When the script has completed a "DEPLOYMENT SUCCEEDED" message will be displayed.
 
@@ -122,7 +122,7 @@ When the script has completed a "DEPLOYMENT SUCCEEDED" message will be displayed
 * If PowerShell script breaks during deployment, you may run the deployment again if there is no conflict (a resource name already exist in other resource group or another tenant) or refer to [Troubleshooting](/Wiki/Troubleshooting.md) page.
 
 * If PowerShell script keeps failing, you may share deployment logs (generated in Deployment\\logs.zip) with the app template support team.
-![Screenshot of logs file](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imageslogs-share.png)
+![Screenshot of logs file](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imageslogs-share.png)
 
 ## Step 2: Create the Question Answering Project
 
@@ -152,19 +152,19 @@ To enable QnA pairs to appear in the multi-turn follow-up prompts please check t
 
 2. You will be prompted to log in with your credentials. Make sure that you log in with an account that is in the list of users allowed to access the configuration app.
 
-![Config web app page](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesconfig-web-app-login.png)
+![Config web app page](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesconfig-web-app-login.png)
 
 3. Get the link to the team with your experts from the Teams client. To do so, open Microsoft Teams, and navigate to the team. Click on the "..." next to the team name, then select "Get link to team".
 
-![Get link to Team](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesget-link-to-Team.png)
+![Get link to Team](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesget-link-to-Team.png)
 
 Click on "Copy" to copy the link to the clipboard.
 
-![Link to team](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imageslink-to-team.png)
+![Link to team](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imageslink-to-team.png)
 
 4. Paste the copied link into the "Team Id" field, then press "OK".
 
-![Add team link form](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesfill-in-team-link.png)
+![Add team link form](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesfill-in-team-link.png)
 
 5. Enter the Question Answering Project name into the "Project Name" field, then press "OK".
 
@@ -181,7 +181,7 @@ In step #1, The powershell script created two Teams app packages: one for end-us
 1. Open the `Manifest` folder in file explorer.
 
 2. There should be 2 ZIP packages with the names `faqplus-enduser.zip`, `faqplus-sme.zip`
-![File Explorer](/https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesfile-explorer.png)
+![File Explorer](https://github.com/OfficeDev/microsoft-teams-apps-faqplus/wiki/Imagesfile-explorer.png)
 
 3. If your tenant has sideloading apps enabled, you can install your app by following the instructions [here](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#load-your-package-into-teams)
 
